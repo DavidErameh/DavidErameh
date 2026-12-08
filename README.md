@@ -1,6 +1,6 @@
 ### Blockchain Engineer · Smart Contract Security · Decentralized Storage
 
-**Founder @[Guild Audits]([https://YOUR_GUILD_AUDITS_LINK](https://github.com/GuildAudits))** · EVM Smart Contracts (Solidity) · IPFS · Arweave · TypeScript & Python
+**Founder @[Guild Audits]((https://github.com/GuildAudits))** · EVM Smart Contracts (Solidity) · IPFS · Arweave · TypeScript & Python
 
 I build and secure EVM systems that anchor data on-chain and verify it against decentralized storage. My work covers Solidity registries and escrows, content-addressed storage pipelines (IPFS, Arweave), and the TypeScript clients that verify everything trustlessly. I also review contracts for a living through **Guild Audits**, so security shapes how I design from day one.
 
