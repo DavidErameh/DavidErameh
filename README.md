@@ -1,52 +1,55 @@
-# Hi, I'm David 👋
+### Blockchain Engineer · Smart Contract Security · Decentralized Storage
 
-I'm a software engineer helping SaaS teams and content creators ship faster — through clean web development, practical AI integrations, and custom plugins/tools built for creator workflows.
+**Founder @ [Guild Audits](https://YOUR_GUILD_AUDITS_LINK)** · EVM Smart Contracts (Solidity) · IPFS · Arweave · TypeScript & Python
 
- 💬 Open to freelance & contract work · 📩 eramehdave@gmail.com
-
----
-
-## What I Do
-
-**🌐 Web Development**
-Full-stack web apps and websites. From landing pages to complex dashboards. Fast, accessible, maintainable.
-
-**🤖 AI & API Integrations for SaaS(Backend Development)**
-I help SaaS products fully develop backend integrating and deveoloping APIs and  AI features that actually improve the product . Think: smart search, automated workflows, content generation, AI-assisted onboarding, API docs etc
-
-**🎨 Plugins & Tools for Content Creators**
-Custom plugins and internal tools that save creators hours — automation for editing pipelines, publishing workflows, analytics, and platform integrations.
-
----
- 
-## Featured Work
- 
-### 🤖 Mandle — AI Content Engine for X
-> AI-powered pipeline that automates content creation for X — ingesting source material, generating on-brand drafts, scoring them for quality, and scheduling posts, plus a reply engine for strategic engagement.
-**Stack:** FastAPI, Convex, Groq (Llama), Next.js, Tailwind CSS
-🔗 [Repo](https://github.com/DavidErameh/mandle)
- 
-### 🌐 DesignProfile — Design System Extractor
-> Full-stack SaaS app that turns any website or image into a complete, exportable design system — colors, typography, spacing, and ready-to-use CSS — powered by Gemini for visual analysis.
-**Stack:** Next.js 15, React 19, Convex, Clerk, Gemini API, Playwright
-🔗 [Repo](https://github.com/DavidErameh/designprofile)
- 
-### 🎨 Auto Captions — AE/Premiere Plugin
-> Native After Effects & Premiere Pro plugin that transcribes, styles, and animates video captions in minutes — word-level timing, animation presets, and editable native layers, no manual work required.
-**Stack:** ExtendScript, FFmpeg, Groq Whisper API, Node.js
-🔗 [Repo](https://github.com/DavidErameh/ae-plugin) · *MVP, actively refining*
- 
-*(Update repo links to live demos as they become available — clients weigh a working demo far more heavily than a repo link.)*
- 
----
-
-## Tech Stack
-
-`JavaScript/TypeScript` `React` `Node.js` `Python` `[your DB]` `OpenAI/Anthropic APIs` `[your other core tools]`
+I build and secure EVM systems that anchor data on-chain and verify it against decentralized storage. My work covers Solidity registries and escrows, content-addressed storage pipelines (IPFS, Arweave), and the TypeScript clients that verify everything trustlessly. I also review contracts for a living through **Guild Audits**, so security shapes how I design from day one.
 
 ---
 
-## Let's Work Together
+### What I Work On
 
-I take on freelance projects in web development, AI feature builds, and creator tooling.
-📩 **Email:** eramehdave@gmail.com
+- **On-Chain Verification (Solidity / EVM)**
+  Attestation registries, escrow mechanisms, and verifiable data pipelines in Solidity (`^0.8.24`) that anchor hashes and CIDs on-chain, with `viem` + TypeScript clients for trustless verification.
+- **Decentralized Storage**
+  Content-addressed architectures across **IPFS** and **Arweave**, with deterministic checksum verification and EVM pointer anchoring. Experience with Filecoin as well. *(Remove if untrue.)*
+- **Smart Contract Security**
+  Manual review, threat modeling, Slither static analysis, and stateful fuzz/invariant testing in Foundry. Focus areas: reentrancy, signature replay, access-control edge cases, and economic exploits.
+- **Tooling & Automation**
+  Python and TypeScript utilities, CLIs, and AI-assisted analysis workflows for auditing and off-chain automation. Rust for high-throughput execution systems.
+
+---
+
+### Selected Repositories & Research
+
+| Project | Focus | Overview |
+| :--- | :--- | :--- |
+| **[`verif-chain-ipfs`](./verif-chain-ipfs)** | EVM + IPFS | On-chain file attestation registry on Sepolia anchoring SHA-256 digests and IPFS CIDs, with a `viem` + TypeScript trustless verification client. |
+| **[`perma-archive-sdk`](./perma-archive-sdk)** | Arweave | Provider-agnostic TypeScript storage adapter and CLI for permanent Arweave archiving (via Irys) with checksum verification and EVM pointer anchoring. |
+| **[`evm-storage-audit`](./evm-storage-audit)** | Security | Guild Audits review of a decentralized storage payment escrow: Foundry exploit PoCs, Slither diagnostics, and an invariant-tested hardened implementation. |
+| **[`SOL-DEXs-ARBITRAGE`](./SOL-DEXs-ARBITRAGE)** | Rust / Solana | Cross-DEX liquidity scanner and atomic arbitrage bot built for high-throughput on-chain execution. |
+| **[`YOUR_TS_OR_PYTHON_REPO`](./YOUR_TS_OR_PYTHON_REPO)** | TypeScript / Python | Your strongest existing TypeScript or Python project. |
+
+---
+
+### How I Work
+
+- **Least privilege:** I use only the access a project needs. No production servers, no private keys.
+- **Security first:** Invariant tests, static analysis, and threat modeling before anything goes near mainnet.
+- **Approval-gated deploys:** Testnet first, mainnet only with the client's sign-off.
+- **Professional by default:** Git-based workflow, clear written communication, and comfortable under NDA and IP-assignment terms.
+
+---
+
+### Technical Stack
+
+- **Smart Contracts & Security:** Solidity, Foundry (`forge`, `cast`, `anvil`), Hardhat, Slither, Echidna, EIP-712, OpenZeppelin
+- **Decentralized Storage:** IPFS (Pinata / Kubo), Arweave (Irys), Filecoin
+- **Languages & Backend:** TypeScript, Python, Rust, Node.js, Go, JSON-RPC, GraphQL
+- **Web3 Clients & Frontend:** `viem`, `wagmi`, `ethers.js`, React, Next.js
+
+---
+
+### Connect
+- **Security Audits & Advisory:** [Guild Audits](https://YOUR_GUILD_AUDITS_LINK)
+- **X / Twitter:** [@YOUR_HANDLE](https://x.com/YOUR_HANDLE)
+- **Contact:** `your.email@domain.com` · Telegram: `@YOUR_TG`
