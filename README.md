@@ -23,9 +23,9 @@ I build and secure EVM systems that anchor data on-chain and verify it against d
 
 | Project | Focus | Overview |
 | :--- | :--- | :--- |
-| **[`verif-chain-ipfs`](./verif-chain-ipfs)** | EVM + IPFS | On-chain file attestation registry on Sepolia anchoring SHA-256 digests and IPFS CIDs, with a `viem` + TypeScript trustless verification client. |
-| **[`perma-archive-sdk`](./perma-archive-sdk)** | Arweave | Provider-agnostic TypeScript storage adapter and CLI for permanent Arweave archiving (via Irys) with checksum verification and EVM pointer anchoring. |
-| **[`evm-storage-audit`](./evm-storage-audit)** | Security | Guild Audits review of a decentralized storage payment escrow: Foundry exploit PoCs, Slither diagnostics, and an invariant-tested hardened implementation. |
+| **[`verif-chain-ipfs`](https://github.com/DavidErameh/verif-chain-ipfs)**| EVM + IPFS | On-chain file attestation registry on Sepolia anchoring SHA-256 digests and IPFS CIDs, with a `viem` + TypeScript trustless verification client. |
+| **[`perma-archive-sdk`](https://github.com/DavidErameh/perma-archive-sdk)** | | Arweave | Provider-agnostic TypeScript storage adapter and CLI for permanent Arweave archiving (via Irys) with checksum verification and EVM pointer anchoring. |
+| **[`evm-storage-audit`](https://github.com/DavidErameh/evm-storage-audit)** | Security | Guild Audits review of a decentralized storage payment escrow: Foundry exploit PoCs, Slither diagnostics, and an invariant-tested hardened implementation. |
 | **[`SOL-DEXs-ARBITRAGE`](./SOL-DEXs-ARBITRAGE)** | Rust / Solana | Cross-DEX liquidity scanner and atomic arbitrage bot built for high-throughput on-chain execution. |
 | **[`YOUR_TS_OR_PYTHON_REPO`](./YOUR_TS_OR_PYTHON_REPO)** | TypeScript / Python | Your strongest existing TypeScript or Python project. |
 
