@@ -27,7 +27,7 @@ I build and secure EVM systems that anchor data on-chain and verify it against d
 | **[`perma-archive-sdk`](https://github.com/DavidErameh/perma-archive-sdk)** | | Arweave | Provider-agnostic TypeScript storage adapter and CLI for permanent Arweave archiving (via Irys) with checksum verification and EVM pointer anchoring. |
 | **[`evm-storage-audit`](https://github.com/DavidErameh/evm-storage-audit)** | Security | Guild Audits review of a decentralized storage payment escrow: Foundry exploit PoCs, Slither diagnostics, and an invariant-tested hardened implementation. |
 |  **[`SOL-DEXs-ARBITRAGE`](https://github.com/DavidErameh/SOL-DEXs-ARBITRAGE)**| Rust / Solana | Cross-DEX liquidity scanner and atomic arbitrage bot built for high-throughput on-chain execution. |
-| **[`YOUR_TS_OR_PYTHON_REPO`](./YOUR_TS_OR_PYTHON_REPO)** | TypeScript / Python | Your strongest existing TypeScript or Python project. |
+| **[`attest-registry`](https://github.com/DavidErameh/attest-registry)** | Solidity · Python · TS | Trustless document attestation registry with Solidity `0.8.24` contracts, a FastAPI + PostgreSQL indexer & SIWE/IPFS proxy, and a Next.js + `viem` client for in-browser 4 MiB chunked SHA-256 verification. |
 
 ---
 
