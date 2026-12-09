@@ -52,4 +52,4 @@ I build and secure EVM systems that anchor data on-chain and verify it against d
 ### Connect
 - **Security Audits & Advisory:** [Guild Audits](https://YOUR_GUILD_AUDITS_LINK)
 - **X / Twitter:** [@YOUR_HANDLE](https://x.com/YOUR_HANDLE)
-- **Contact:** `your.email@domain.com` · Telegram: `@YOUR_TG`
+- **Contact:** `eramehdave@gmail.com` · Telegram: `@daviderameh`
